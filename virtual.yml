@@ -1,0 +1,21 @@
+package: config-virtual-test
+desc: A metapackage of virtual packages
+depends:
+  - virtual: default
+  - virtual: postfix1
+  - virtual: postfix2
+  - virtual: postfix3
+virtuals:
+  - package: config1
+    desc: An example config1
+    provides:
+      - virtual: postfix1
+      - virtual: postfix2
+  - package: config2
+    desc: An example config2
+    provides:
+      - virtual: default
+  - package: config3
+    desc: An example config3
+    provides:
+      - virtual: postfix3

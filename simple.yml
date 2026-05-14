@@ -1,0 +1,15 @@
+package: config-abc-test
+desc: Конфиг для ABC
+depends:
+  - package: domain1
+    desc: Конфиг для Domain1
+    depends:
+      - package: desktop
+        desc: Конфиг для Domain1 + desktop
+  - package: domain2
+    desc: Конфиг для Domain2
+    depends:
+      - package: desktop
+        desc: Конфиг для Domain2 + desktop
+      - package: laptop
+        desc: Конфиг для Domain2 + laptop
